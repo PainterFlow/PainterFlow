@@ -14,9 +14,9 @@
 ### Current Projects
 
 - [Anytype BlobUI App](https://github.com/PainterFlow/Anytype-BlobUI)
+- [Own Website](https://github.com/PainterFlow/painterflow.github.io)
 - My Own Game (*private*)
 - Learning Blender.
-- Own Website (*planned*)
 
 ### Past Projects
 
