@@ -13,10 +13,10 @@
 
 ### Current Projects
 
-- Spotlight & Dynamic island on Windows (*private*)
 - [My Own Website](https://github.com/PainterFlow/painterflow.github.io)
-- My Own Game (*private*)
 - [Anyblob Light](https://github.com/PainterFlow/anyblob-light)
+- Spotlight & Dynamic island on Windows (*private*)
+- My Own Game (*private*)
 - Learning Blender.
 
 ### Past Projects
