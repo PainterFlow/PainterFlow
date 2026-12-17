@@ -13,12 +13,14 @@
 
 ### Current Projects
 
-- [Anytype BlobUI App](https://github.com/PainterFlow/Anytype-BlobUI)
+- Spotlight & Dynamic island on Windows (*private*)
 - [My Own Website](https://github.com/PainterFlow/painterflow.github.io)
 - My Own Game (*private*)
+- [Anyblob Light](https://github.com/PainterFlow/anyblob-light)
 - Learning Blender.
 
 ### Past Projects
 
+- [BlobUI App](
 - [VanillaSquared Website & Minecraft Mod](https://github.com/VanillaSquared)
-- Some other stuff I can't share anymore 😭
+- Some other stuff I can't find anymore 😭
