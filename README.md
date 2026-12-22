@@ -21,6 +21,6 @@
 
 ### Past Projects
 
-- [BlobUI App](
+- [BlobUI App](https://github.com/PainterFlow/Anytype-BlobUI)
 - [VanillaSquared Website & Minecraft Mod](https://github.com/VanillaSquared)
 - Some other stuff I can't find anymore 😭
