@@ -15,7 +15,7 @@
 
 - [My Own Website](https://github.com/PainterFlow/painterflow.github.io)
 - [Anyblob Light](https://github.com/PainterFlow/anyblob-light)
-- Spotlight & Dynamic island on Windows (*private*)
+- Windows Arse (Spotlight & Dynamic island on Windows) (*private*)
 - My Own Game (*private*)
 - Learning Blender.
 
